@@ -20,6 +20,8 @@ The current list of documents and patterns implemented on this project are:
    Cadastro Nacional de Pessoas Jurídicas (_brazilian federal document required for legal persons_)
 - **PIS** \
    Programa de Integração Social (_brazilian federal document required for natural persons_)
+- **PHONE** \
+   Brazilian landline and mobile numbers with DDD area codes and optional +55 country code
 
 # Tests
 
